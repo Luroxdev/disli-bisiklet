@@ -1,0 +1,305 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	width: 1200px;
+	margin: 0 auto;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+nav {
+	height: 80px;
+	margin: 0 80px 0 80px;
+	border-bottom: 1px solid #d9dee8;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+nav h3 {
+	font-size: 20px;
+	font-weight: bold;
+	color: #14213d;
+}
+
+.link {
+	display: flex;
+	gap: 32px;
+}
+
+nav a {
+	text-decoration: none;
+	font-size: 16px;
+	color: #55607a;
+}
+
+#giris {
+	display: flex;
+	padding: 72px 0 72px 0;
+	margin: 0 80px 0 80px;
+	gap: 80px;
+}
+
+.sol-icerik h1 {
+	font-size: 56px;
+	line-height: 62px;
+	color: #14213d;
+}
+
+.sol-icerik p {
+	font-size: 16px;
+	line-height: 29px;
+	color: #55607a;
+}
+
+.sol-icerik {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 24px;
+	max-width: 613px;
+}
+
+.sol-icerik button {
+	padding: 14px 28px;
+	border: none;
+	border-radius: 4px;
+	background-color: #1f4fd8;
+	color: white;
+}
+
+.sag-icerik {
+	width: 360px;
+	padding: 32px;
+	background-color: #eef1f5;
+	border: none;
+	border-radius: 6px;
+}
+
+.sag-icerik h3 {
+	color: #14213d;
+	font-size: 20px;
+	margin-bottom: 12px;
+}
+
+.sag-icerik ul {
+	list-style: none;
+}
+
+.sag-icerik li {
+	font-size: 16px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	border-top: 1px solid #d9dee8;
+	padding: 14px 0;
+	margin: 0;
+}
+
+#price-list {
+	margin: 0 80px;
+	padding-bottom: 72px;
+}
+
+#price-list h2 {
+	color: #14213d;
+	font-size: 32px;
+	margin-bottom: 16px;
+}
+
+#price-list ul {
+	border-top: 2px solid #14213d;
+	list-style: none;
+}
+
+#price-list li {
+	border-bottom: 1px solid #d9dee8;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 22px 0;
+}
+
+.hizmet {
+	display: flex;
+	flex: 1;
+	color: #14213d;
+	font-size: 18px;
+	font-weight: bold;
+}
+
+.sure {
+	width: 160px;
+	color: #55607a;
+	font-size: 16px;
+}
+
+.price {
+	font-size: 18px;
+	color: #14213d;
+	text-align: right;
+}
+
+.nasil {
+	margin: 0;
+	padding: 72px 80px;
+}
+
+.nasil h2 {
+	color: #14213d;
+	font-size: 32px;
+	margin-bottom: 32px;
+}
+
+.steps {
+	display: flex;
+	flex-direction: row;
+	gap: 48px;
+}
+
+.nasil article {
+	flex: 1;
+	padding-top: 20px;
+	border-top: 2px solid #14213d;
+	align-items: center;
+}
+
+.nasil .adim {
+	color: #14213d;
+	font-size: 20px;
+	margin-bottom: 10px;
+}
+
+.nasil p {
+	font-size: 16px;
+	line-height: 25px;
+	color: #55607a;
+}
+
+#parcalar {
+	margin: 0;
+	padding: 72px 80px;
+}
+
+#parcalar h2 {
+	color: #14213d;
+	margin-bottom: 24px;
+	font-size: 32px;
+}
+
+.cards {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 24px;
+}
+
+#parcalar article {
+	width: 330px;
+	padding: 24px;
+	border: 1px solid #d9dee8;
+}
+
+#parcalar h3 {
+	color: #14213d;
+}
+
+.card-name {
+	font-size: 20px;
+	margin-bottom: 10px;
+}
+
+#parcalar p {
+	font-size: 16px;
+}
+
+.card-price {
+	margin-top: 20px;
+	font-size: 18px;
+}
+
+#sorular {
+	margin: 0 80px;
+	padding-bottom: 72px;
+	display: flex;
+	gap: 80px;
+}
+
+.sorular-sol {
+	width: 320px;
+}
+
+.sorular-sol h2 {
+	color: #14213d;
+	font-size: 32px;
+}
+
+.sorular-sag ul {
+	list-style: none;
+}
+
+.sorular-sag li {
+	border-top: 1px solid #d9dee8;
+	padding: 20px 0;
+}
+
+.sorular-sag h3 {
+	color: #14213d;
+	margin-bottom: 5px;
+	font-size: 18px;
+}
+
+.sorular-sag p {
+	color: #55607a;
+	font-size: 16px;
+}
+
+#randevu {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 56px 80px;
+	text-align: justify;
+	background-color: #1f4fd8;
+}
+
+#randevu h2 {
+	color: white;
+	font-size: 32px;
+}
+
+#randevu button {
+	padding: 14px 28px;
+	background-color: white;
+	border: none;
+	border-radius: 4px;
+	font-size: 14px;
+	font-weight: bold;
+	color: #1f4fd8;
+}
+
+footer {
+	padding: 48px 80px;
+	background-color: #14213d;
+	display: flex;
+	gap: 48px;
+	align-items: center;
+	justify-content: space-between;
+}
+
+footer article {
+	flex: 1;
+}
+
+footer h4 {
+	color: white;
+	margin-bottom: 5px;
+}
+
+footer p {
+	color: white;
+	font-size: 15px;
+	line-height: 26px;
+}
